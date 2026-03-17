@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mount Kenya University</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="top-bar">
+        <div class="top-left">
+        <a href="#">Staffs</a>
+        <a href="#">Students</a>
+        <a href="#">Self Service</a>
+        <a href="#">Careers</a>
+        <a href="#">Join Us</a>
+    </div>
+
+    <div class="top-right">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fas fa-search"></i></a>
+    </div>
+    </div>
+
+    <nav class="navbar">
+        <h1 class="logo">Mount Kenya University</h1>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Schools</a></li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle">&#9776;</div>
+    </nav>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+    <img src="mkuimage.jpeg" alt="University Image">
+    <div class="hero-text">
+        <h2>Unlocking Infinite Possibilities</h2>
+        <p>Empowering students through quality education</p>
+        <a href="#" class="btn">Apply Now</a>
+    </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="about">
+    <h2>About Us</h2>
+    <p>
+        Mount Kenya University is committed to providing quality education, 
+        innovation, and research to empower students for global opportunities.
+    </p>
+</section>
+
+<!-- ===== ACADEMICS ===== -->
+<section class="academics">
+    <h2>Our Programs</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Learn programming, AI, and software development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business</h3>
+            <p>Develop leadership and management skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Health Sciences</h3>
+            <p>Train for careers in medical and health fields.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CALL TO ACTION ===== -->
+<section class="cta">
+    <h2>Join Us Today</h2>
+    <p>Start your journey with MKU</p>
+    <a href="#" class="btn">Apply Now</a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h4>Academics</h4>
+            <p>Programs</p>
+            <p>E-learning</p>
+            <p>Student Portal</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Resources</h4>
+            <p>Library</p>
+            <p>Research</p>
+            <p>Careers</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: info@mku.ac.ke</p>
+            <p>Phone: 0797308872</p>
+        </div>
+
+    </div>
+
+    <p class="designer">Designed by High-Tech Designers</p>
+</footer>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle('active');
+        });
+    });
+</script>
+</script>
+</body>
+</html>
